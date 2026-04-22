@@ -1,0 +1,16 @@
+[
+  {
+    "id": "obs_rock_01",
+    "type": "boulder",
+    "lat": -9.942000, 
+    "lon": 19.997000,
+    "radius_m": 4.5
+  },
+  {
+    "id": "obs_crater_01",
+    "type": "micro_crater",
+    "lat": -9.920000,
+    "lon": 19.996000,
+    "radius_m": 12.0
+  }
+]
