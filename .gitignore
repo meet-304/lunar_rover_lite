@@ -1,0 +1,54 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.python-version
+.venv/
+venv/
+ENV/
+env/
+
+# Environment and secret files
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Generated image patches and large intermediate data
+static/patches/
+*.tif
+*.tiff
+*.vrt
+*.jp2
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.zip
+*.tar
+*.gz
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# Ignore large dataset files and caches
+*.cache
+*.dat
+*.idx
+*.aux
+*.out
